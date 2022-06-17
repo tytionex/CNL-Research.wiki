@@ -2,6 +2,7 @@
 # Anaconda
 https://docs.brainrender.info/installation/installation
 # Spyder
+https://www.psych.mcgill.ca/labs/mogillab/anaconda2/lib/python2.7/site-packages/spyder/doc/installation
 # PyCharm
 
 <details>
