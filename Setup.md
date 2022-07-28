@@ -1,4 +1,5 @@
 # BrainRender
+- Inside designated Anaconda environment, type "pip install brainrender" 
 # Anaconda
 https://docs.brainrender.info/installation/installation
 # Spyder
