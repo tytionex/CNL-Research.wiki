@@ -1,4 +1,4 @@
-# Random
+## Example Animation
 
-https://user-images.githubusercontent.com/85765786/181646950-008f44a9-84c1-417c-b9e6-fa802b80b2e4.mp4
+![ezgif com-gif-maker-3-2](https://user-images.githubusercontent.com/85765786/181648039-735b81f5-8335-4ec8-9654-b6ce82944d3b.gif)
 
