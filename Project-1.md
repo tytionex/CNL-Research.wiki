@@ -1,4 +1,4 @@
-# SWC to PNG generator
+<h1>SWC to PNG generator</h1>
 - The Python script takes a single swc file and generates pictures based on a given percentage of the original swc file.
 ## Example Animation
 
