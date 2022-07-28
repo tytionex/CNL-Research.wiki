@@ -3,7 +3,7 @@
 # Anaconda
 <a>https://docs.brainrender.info/installation/installation</a>
 # Spyder
-https://www.psych.mcgill.ca/labs/mogillab/anaconda2/lib/python2.7/site-packages/spyder/doc/installation
+More information [here](https://www.psych.mcgill.ca/labs/mogillab/anaconda2/lib/python2.7/site-packages/spyder/doc/installation)
 - PyCharm is another option, but running individual cells feature is only avalible on the scientific version, which is not free. 
 
 <details>
